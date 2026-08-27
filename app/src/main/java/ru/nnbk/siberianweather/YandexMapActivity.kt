@@ -69,7 +69,7 @@ class YandexMapActivity : AppCompatActivity() {
                 if (status == "R") {
                     val confirmed = showConfirmDialog("Подтвердить заказ")
                     if (confirmed) {
-                        sshCommand("interface disable ether2")
+                        newSshCommand("interface ethernet disable sfp-sfpplus1")
                         binding.orderButton.text = getString(R.string.unOrderTaxiText)
                         binding.text.text = getString(R.string.searchDriverText)
                         status = "X"
@@ -78,7 +78,7 @@ class YandexMapActivity : AppCompatActivity() {
                 } else {
                     val confirmed = showConfirmDialog("Отменить заказ")
                     if (confirmed) {
-                        sshCommand("interface enaable ether2")
+                        newSshCommand("interface ethernet enable sfp-sfpplus1")
                         binding.orderButton.text = getString(R.string.orderTaxiText)
                         binding.text.text = ""
                         status = "R"

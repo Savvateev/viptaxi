@@ -9,7 +9,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "ru.nnbk.siberianweather"
+        applicationId = "ru.nnbk.siberianweather.new"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -38,6 +38,7 @@ android {
         compose = true
         viewBinding = true
     }
+
 }
 
 dependencies {

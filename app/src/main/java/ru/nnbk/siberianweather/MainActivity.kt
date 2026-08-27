@@ -20,8 +20,8 @@ class MainActivity : AppCompatActivity() {
         var status : Char = ' '
         lifecycleScope.launch {
             try {
-                val str = sshCommand("interface print")
-                status = getPortStatus(str, getText(R.string.port) as String)
+                val str = newSshCommand("interface print")
+                status = getPortStatus(str, getText(R.string.sfpPort) as String)
             } catch (e: Exception) {
                 showRetryDialog()
             }
